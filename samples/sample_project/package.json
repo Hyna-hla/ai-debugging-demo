@@ -1,0 +1,16 @@
+{
+  "name": "checkout-service",
+  "version": "0.1.0",
+  "main": "static/app.js",
+  "scripts": {
+    "build": "webpack --mode production",
+    "test": "jest"
+  },
+  "dependencies": {
+    "axios": "^1.7.7"
+  },
+  "devDependencies": {
+    "webpack": "^5.94.0",
+    "jest": "^29.7.0"
+  }
+}
