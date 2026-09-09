@@ -1,6 +1,6 @@
 # Investigation Report — `project.zip`
 
-> 由 `project_diagnose.py` 自动生成于 2026-09-09 11:35:44
+> 由 `project_diagnose.py` 自动生成于 2026-09-09 11:50:37
 
 ## 1. 执行摘要
 
